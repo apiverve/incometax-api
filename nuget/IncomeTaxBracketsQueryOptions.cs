@@ -23,7 +23,7 @@ namespace APIVerve.API.IncomeTaxBrackets
         public int? Year { get; set; }
 
         /// <summary>
-        /// Two-letter US state code (or DC) to add that state's income tax brackets, standard deduction and personal exemption. States with no wage income tax return hasIncomeTax false. State tables start at 2023; a later year not yet published uses the latest edition.
+        /// Two-letter US state code (or DC), or the full state name (New York), to add that state's income tax brackets, standard deduction and personal exemption. States with no wage income tax return hasIncomeTax false. State tables start at 2023; a later year not yet published uses the latest edition.
         /// </summary>
         [JsonProperty("state")]
         public string State { get; set; }
